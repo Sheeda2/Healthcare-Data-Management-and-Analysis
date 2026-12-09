@@ -60,30 +60,35 @@ The analysis included:
 - Most frequently recorded medications.
 - Most frequently recorded procedures.
 - Most frequently recorded clinical observations.
+- Used INNER JOIN and LEFT JOIN to combine patient, encounter, condition and medication data.
+- Examined encounter counts and average claim costs and identified patients with zero medication records. 
 
 Key findings included:
 - The Patients table contained 111 records, comprising 62 female and 49 male patients.
 - Ambulatory encounters were the most frequently recorded encounter class, with 2,446 records.
 - Depression screening was the most frequently recorded procedure, with 1,416 records.
 - Diastolic and systolic blood pressure were the most frequently recorded clinical observations, with 1,403 records each.
+- Male SNF encounters have the highest average claim cost of $19,079.10, followed by female SNF encounters at $14,726.73.
+- Medication review due(situation) was the most frequently recorded condition in the diagnosis results, with 245 occurrences    among females and 219 occurrences among males, both within wellness encounters.
 
 ## Limitations
 
 - The datasets are synthetic and do not represent real patient records or actual healthcare outcomes.
 - The analysis is limited to the six selected datasets.
 - Duplicate records identified in three tables were retained for further review.
-- The project focuses on basic SQL data management, data quality checks, and exploratory analysis rather than advanced statistical analysis or predictive modelling.
+- The project focuses on basic SQL data management, data quality checks, and exploratory analysis rather than advanced          statistical analysis or predictive modelling.
 - Record counts do not necessarily represent unique patients.
 
 ## SQL Scripts
 
-The project SQL scripts are organised into six files:
+The project SQL scripts are organised into seven files:
 - `01_patients.sql` - Patients table creation, data preparation, and quality checks.
 - `02_encounters.sql` - Encounters table creation, data preparation, and quality checks.
 - `03_conditions.sql` - Conditions table creation, data preparation, and quality checks.
 - `04_medications.sql` - Medications table creation, data preparation, and quality checks.
 - `05_procedures.sql` - Procedures table creation, data preparation, and quality checks.
 - `06_observations.sql` - Observations table creation, data preparation, and quality checks.
+- `07_exploratory_joins.sql` - Exploratory multi-table analysis using INNER JOIN and LEFT JOIN to connect patient                demographics, encounters, clinical conditions, and medication records. Includes grouped encounter counts, average claim       costs, and medication record completeness checks.
 
 ## Project Purpose
 
